@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aether | Chatbots y agentes telefónicos con IA para empresas</title>
+<meta name="description" content="Chatbots y agentes telefónicos con IA para empresas en España. Atención al cliente 24/7, captación de clientes y más facturación a menor coste. Lo implantamos en 1 a 3 días.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Aether">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://aetherstudio.es/">
+
+<!-- Open Graph / LinkedIn / WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Aether">
+<meta property="og:url" content="https://aetherstudio.es/">
+<meta property="og:title" content="Aether | Chatbots y agentes telefónicos con IA para empresas">
+<meta property="og:description" content="Automatiza la atención al cliente y la captación con IA que trabaja 24/7. Más facturación, menos costes. Implantación en 1 a 3 días.">
+<meta property="og:image" content="https://aetherstudio.es/og-image.jpg">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aether | Chatbots y agentes telefónicos con IA para empresas">
+<meta name="twitter:description" content="Automatiza la atención al cliente y la captación con IA que trabaja 24/7. Más facturación, menos costes.">
+<meta name="twitter:image" content="https://aetherstudio.es/og-image.jpg">
+
+<!-- Datos estructurados (Schema.org) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://aetherstudio.es/#empresa",
+      "name": "Aether",
+      "alternateName": "Aether Studio",
+      "url": "https://aetherstudio.es/",
+      "image": "https://aetherstudio.es/og-image.jpg",
+      "description": "Agencia especializada en escalar negocios B2B con inteligencia artificial: chatbots y agentes telefónicos IA para atención al cliente 24/7 y captación de clientes.",
+      "email": "aether.avatar@gmail.com",
+      "telephone": "+34614576542",
+      "founder": { "@type": "Person", "name": "Hugo Pérez Mené" },
+      "address": { "@type": "PostalAddress", "streetAddress": "Calle La Milagrosa 30", "addressCountry": "ES" },
+      "areaServed": { "@type": "Country", "name": "España" },
+      "knowsAbout": ["Inteligencia artificial", "Chatbots", "Agentes de voz con IA", "Automatización de procesos", "Atención al cliente", "Captación de clientes"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de automatización con IA",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Chatbots con IA", "serviceType": "Chatbot para WhatsApp, web e Instagram", "description": "Asistente que responde en segundos 24/7, cualifica leads, los registra en el CRM y reserva citas." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Agentes telefónicos IA", "serviceType": "Agente de voz con IA", "description": "Agente de voz que atiende y realiza llamadas 24/7, reserva citas, toma pedidos y resume cada llamada en el CRM." } }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aetherstudio.es/#web",
+      "url": "https://aetherstudio.es/",
+      "name": "Aether",
+      "inLanguage": "es-ES",
+      "publisher": { "@id": "https://aetherstudio.es/#empresa" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Qué tareas puede hacer la IA por mí?", "acceptedAnswer": { "@type": "Answer", "text": "Conseguir clientes y decirte cuáles están más interesados. Atender a tus clientes las 24 horas, todos los días de la semana." } },
+        { "@type": "Question", "name": "¿Necesito saber de tecnología?", "acceptedAnswer": { "@type": "Answer", "text": "No. Nosotros lo preparamos y lo conectamos todo. Te lo entregamos listo para usar." } },
+        { "@type": "Question", "name": "¿Cuánto tardáis en tenerlo listo?", "acceptedAnswer": { "@type": "Answer", "text": "Entre 1 y 3 días. En ese tiempo lo preparamos, lo conectamos con tus herramientas y lo dejamos funcionando." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+    /* Layout: página oscura de una sola columna, secciones separadas por filetes finos, rejilla brutalista en las cifras. */
+    :root {
+        --bg-color: #050505;
+        --text-primary: #ededed;
+        --text-secondary: #888888;
+        --border-color: #222222;
+        color-scheme: dark;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+        background-color: var(--bg-color);
+        color: var(--text-primary);
+        font-family: 'Inter', system-ui, sans-serif;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection { background: #fff; color: #000; }
+
+    h1, h2, h3, h4, .font-display {
+        font-family: 'Syne', 'Inter', system-ui, sans-serif;
+    }
+
+    /* Marquee Animation */
+    .marquee-container {
+        display: flex;
+        width: 200%;
+        animation: marquee 20s linear infinite;
+    }
+    .marquee-container:hover { animation-play-state: paused; }
+
+    @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-color); }
+    ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #555; }
+
+    /* FAQ siempre visible */
+    .faq-grid { display: flex; flex-direction: column; border-top: 1px solid var(--border-color); }
+    .faq-row {
+        display: grid; grid-template-columns: 1fr; gap: 14px;
+        padding-block: 40px; border-bottom: 1px solid var(--border-color);
+    }
+    .faq-q { font-family: 'Syne', 'Inter', system-ui, sans-serif; font-size: 1.35rem; line-height: 1.25; font-weight: 600; color: var(--text-primary); text-wrap: balance; }
+    .faq-a { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; max-width: 60ch; min-width: 0; }
+    @media (min-width: 768px) {
+        .faq-row { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 48px; padding-block: 48px; }
+        .faq-q { font-size: 1.5rem; }
+    }
+    .hero-hook { letter-spacing: -0.01em; }
+
+    a:focus-visible {
+        outline: 2px solid #ededed;
+        outline-offset: 3px;
+    }
+
+    /* Subtle Fade In */
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeIn 0.8s ease-out forwards;
+    }
+    @keyframes fadeIn {
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .delay-100 { animation-delay: 100ms; }
+    .delay-200 { animation-delay: 200ms; }
+    .delay-300 { animation-delay: 300ms; }
+
+    /* Cabecera fija: respeta la zona segura superior en móviles */
+    .site-header { padding-top: env(safe-area-inset-top, 0px); }
+    .wa-float {
+        left: calc(1.5rem + env(safe-area-inset-left, 0px));
+        bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Vídeo de fondo del hero */
+    .hero-media { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+    .hero-video { width: 100%; height: 100%; object-fit: cover; opacity: 1; filter: grayscale(1) brightness(1.15); }
+    .hero-shade {
+        position: absolute; inset: 0;
+        background:
+            radial-gradient(ellipse 55% 50% at 50% 46%, rgba(5,5,5,.72) 0%, rgba(5,5,5,.35) 55%, rgba(5,5,5,0) 100%),
+            linear-gradient(to bottom, rgba(5,5,5,.7) 0%, rgba(5,5,5,0) 28%, rgba(5,5,5,0) 72%, #050505 100%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .hero-video { display: none; }
+        .hero-media { background: url("media/hero-poster.jpg") center / cover no-repeat; }
+    }
+
+    /* Demos animadas de los servicios */
+    .demo-screen { background: #0b0b0b; }
+    .demo-tag {
+        font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+        color: #777; border: 1px solid #2a2a2a; border-radius: 999px; padding: 2px 8px;
+    }
+    .msg {
+        max-width: 82%; padding: .55rem .8rem; border-radius: 14px;
+        font-size: 13px; line-height: 1.4; animation: msgIn .35s ease-out;
+    }
+    .msg-user { align-self: flex-end; background: #ededed; color: #050505; border-bottom-right-radius: 4px; }
+    .msg-bot { align-self: flex-start; background: #1a1a1a; color: #ededed; border: 1px solid #262626; border-bottom-left-radius: 4px; }
+    .typing {
+        align-self: flex-start; display: flex; gap: 4px; padding: .7rem .85rem;
+        background: #1a1a1a; border: 1px solid #262626; border-radius: 14px; animation: msgIn .25s ease-out;
+    }
+    .typing span { width: 6px; height: 6px; border-radius: 50%; background: #777; animation: blink 1s infinite; }
+    .typing span:nth-child(2) { animation-delay: .15s; }
+    .typing span:nth-child(3) { animation-delay: .3s; }
+    .sys-chip {
+        align-self: center; font-size: 11px; letter-spacing: .04em; color: #25D366;
+        background: rgba(37,211,102,.08); border: 1px solid rgba(37,211,102,.25);
+        border-radius: 999px; padding: 4px 10px; text-align: center; animation: msgIn .35s ease-out;
+    }
+    .line { animation: msgIn .35s ease-out; }
+    .line .who { display: block; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #555; margin-bottom: 2px; }
+    .line p { font-size: 13px; line-height: 1.45; color: #9a9a9a; }
+    .line-agent p { color: #ededed; }
+    .call-icon { background: rgba(37,211,102,.12); color: #25D366; }
+    .wave { display: flex; align-items: center; justify-content: center; gap: 3px; height: 36px; }
+    .wave i {
+        display: block; width: 3px; height: 100%; background: #ededed; border-radius: 2px;
+        transform: scaleY(.12); opacity: .3; transition: opacity .3s;
+    }
+    .is-playing .wave.active i { animation: wave .9s ease-in-out infinite; animation-delay: var(--d); opacity: .9; }
+    .demo:not(.is-playing) .wave.active i { transform: scaleY(var(--h)); opacity: .6; }
+
+    .demo-controls { display: flex; align-items: center; gap: 12px; padding: 12px 16px; }
+    .demo-toggle {
+        flex: none; width: 34px; height: 34px; border-radius: 999px; background: #ededed; color: #050505;
+        display: flex; align-items: center; justify-content: center; transition: background .2s;
+    }
+    .demo-toggle:hover { background: #fff; }
+    .demo-toggle:focus-visible { outline: 2px solid #ededed; outline-offset: 3px; }
+    .demo-toggle svg { width: 14px; height: 14px; fill: currentColor; }
+    .demo-toggle .i-play { display: none; }
+    .demo:not(.is-playing) .demo-toggle .i-play { display: block; }
+    .demo:not(.is-playing) .demo-toggle .i-pause { display: none; }
+    .demo-track { flex: 1; height: 3px; background: #222; border-radius: 2px; overflow: hidden; }
+    .demo-progress { height: 100%; width: 0; background: #ededed; }
+    .demo-time { font-size: 12px; color: #888; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+    .demo-sound {
+        flex: none; height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid #333;
+        color: #ededed; display: flex; align-items: center; gap: 6px; font-size: 12px; transition: border-color .2s, background .2s;
+    }
+    .demo-sound:hover { border-color: #555; }
+    .demo-sound:focus-visible { outline: 2px solid #ededed; outline-offset: 3px; }
+    .demo-sound svg { width: 16px; height: 16px; fill: currentColor; }
+    .demo-sound .i-sound { display: none; }
+    .sound-on .demo-sound { background: #ededed; color: #050505; border-color: #ededed; }
+    .sound-on .demo-sound .i-sound { display: block; }
+    .sound-on .demo-sound .i-muted { display: none; }
+    .sound-on .demo-sound-label { display: none; }
+    @media (max-width: 480px) { .demo-sound-label { display: none; } .demo-sound { padding: 0; width: 34px; justify-content: center; } }
+
+    /* Páginas legales */
+    .legal-overlay {
+        position: fixed; inset: 0; z-index: 70; overflow-y: auto; background: var(--bg-color);
+        padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    }
+    .legal-open, .legal-open body { overflow: hidden; }
+    .legal-bar {
+        position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center;
+        max-width: 48rem; margin: 0 auto; padding: 20px 24px; background: var(--bg-color); border-bottom: 1px solid var(--border-color);
+    }
+    .legal-close { font-size: 14px; color: var(--text-secondary); display: inline-flex; gap: 8px; align-items: center; transition: color .2s; }
+    .legal-close:hover { color: var(--text-primary); }
+    .legal-doc { max-width: 48rem; margin: 0 auto; padding: 40px 24px 96px; color: #bdbdbd; line-height: 1.7; font-size: 15px; }
+    .legal-doc h1 { font-family: 'Syne', 'Inter', system-ui, sans-serif; font-size: clamp(2rem, 5vw, 2.75rem); font-weight: 700; color: var(--text-primary); letter-spacing: -0.02em; text-wrap: balance; }
+    .legal-doc h2 { font-family: 'Syne', 'Inter', system-ui, sans-serif; font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin: 2.25rem 0 .75rem; }
+    .legal-doc p { margin: 0 0 .9rem; max-width: 65ch; }
+    .legal-doc ul { margin: 0 0 .9rem; padding-left: 1.2rem; list-style: disc; max-width: 65ch; }
+    .legal-doc li { margin-bottom: .35rem; }
+    .legal-doc strong { color: var(--text-primary); font-weight: 500; }
+    .legal-doc a { color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+    .legal-date { color: #666; font-size: 13px; margin-top: .5rem !important; }
+
+    .faq-list { display: flex; flex-direction: column; gap: 8px; }
+    .faq-list li { display: flex; gap: 10px; }
+    .faq-list li::before { content: "✦"; color: #555; }
+
+    /* Formulario de contacto */
+    section[id] { scroll-margin-top: 80px; }
+    .lead-form { display: flex; flex-direction: column; gap: 22px; }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field label { font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); }
+    .field input, .field textarea {
+        width: 100%; background: var(--bg-color); color: var(--text-primary); border: 1px solid var(--border-color);
+        border-radius: 12px; padding: 14px 16px; font-size: 16px; font-family: inherit; transition: border-color .2s;
+    }
+    .field textarea { resize: vertical; min-height: 128px; }
+    .field input::placeholder, .field textarea::placeholder { color: #555; }
+    .field input:hover, .field textarea:hover { border-color: #3a3a3a; }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--text-primary); }
+    .field [aria-invalid="true"] { border-color: #e5484d; }
+    .field-error { font-size: 13px; color: #ff8a8d; }
+    .lead-submit {
+        align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: #fff; color: #000;
+        padding: 16px 32px; border-radius: 999px; font-weight: 600; transition: background .2s;
+    }
+    .lead-submit:hover { background: #e5e5e5; }
+    .lead-submit:focus-visible { outline: 2px solid #ededed; outline-offset: 3px; }
+    .lead-ok { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid rgba(37,211,102,.3); background: rgba(37,211,102,.06); border-radius: 12px; }
+    .lead-ok[hidden] { display: none; }
+    .lead-wa { align-self: flex-start; margin-top: 6px; color: #25D366; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 480px) { .lead-submit { align-self: stretch; justify-content: center; } }
+
+    .service-list { display: flex; flex-direction: column; gap: 8px; color: #bdbdbd; font-size: 15px; }
+    .service-list li { display: flex; gap: 10px; }
+    .service-list li::before { content: "✦"; color: #555; }
+
+    @keyframes msgIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+    @keyframes wave { 0%, 100% { transform: scaleY(.12); } 50% { transform: scaleY(var(--h)); } }
+
+    @media (prefers-reduced-motion: reduce) {
+        .msg, .typing, .sys-chip, .line { animation: none; }
+        .fade-in { animation: none; opacity: 1; transform: none; }
+        .marquee-container { animation: none; }
+        html { scroll-behavior: auto; }
+    }
+</style>
+</head>
+<body>
+<!-- Header -->
+<header class="site-header fixed top-0 left-0 w-full z-50 bg-[#050505]/90 backdrop-blur-md border-b border-[#222]">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <a href="#" class="text-xl font-display font-bold tracking-tight uppercase" aria-label="Ir al inicio">
+            Aether
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#888]" aria-label="Navegación principal">
+            <a href="#servicios" class="hover:text-white transition-colors" aria-label="Ver lo que hacemos">Servicios</a>
+            <a href="#beneficios" class="hover:text-white transition-colors" aria-label="Ver por qué elegirnos">Ventajas</a>
+            <a href="#faq" class="hover:text-white transition-colors" aria-label="Preguntas frecuentes">Preguntas</a>
+        </nav>
+        <a href="#formulario" class="bg-white text-black px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-gray-200 transition-colors flex items-center gap-2" aria-label="Ir al formulario de contacto">
+            Hablemos <span class="text-lg leading-none" aria-hidden="true">→</span>
+        </a>
+    </div>
+</header>
+
+<main>
+<!-- Hero Section -->
+<section class="hero relative overflow-hidden pt-32 pb-20 md:pt-48 md:pb-32 px-6 border-b border-[#222] min-h-[90vh] flex flex-col justify-center">
+    <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg" disablepictureinpicture>
+            <source src="media/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+    </div>
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+        <div class="inline-block border border-[#222] px-4 py-1.5 rounded-full text-xs font-medium tracking-wide text-[#888] uppercase mb-10 fade-in">
+            Especialistas en hacer crecer empresas
+        </div>
+        <h1 class="text-5xl md:text-6xl lg:text-7xl font-display font-normal tracking-tight leading-[1.1] mb-8 max-w-4xl mx-auto text-balance fade-in delay-100">
+            Haz crecer tu negocio con IA <span class="text-neutral-400 italic">que vende 24/7</span>.
+        </h1>
+        <p class="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto mb-6 font-light tracking-wide fade-in delay-200">
+            Un asistente que contesta a tus clientes por WhatsApp y por teléfono, a cualquier hora, y les da cita por ti.
+        </p>
+        <p class="hero-hook font-display text-xl md:text-2xl font-semibold text-white mx-auto mb-14 fade-in delay-200">
+            Mayor facturación, menos costes.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 fade-in delay-300">
+            <a href="https://wa.me/34614576542" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-white text-black px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-200 transition-colors flex items-center justify-center gap-2" aria-label="Pedir presupuesto de automatización con IA por WhatsApp">
+                Pedir presupuesto <span aria-hidden="true">→</span>
+            </a>
+            <a href="#servicios" class="w-full sm:w-auto border border-[#222] bg-transparent text-white px-8 py-4 rounded-full text-base font-medium hover:bg-[#111] transition-colors flex items-center justify-center" aria-label="Ver cómo funciona nuestra IA">
+                Ver cómo funciona
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Marquee Section -->
+<div class="border-b border-[#222] overflow-hidden py-4 bg-[#0a0a0a]">
+    <div class="marquee-container text-sm md:text-base font-display font-medium uppercase tracking-widest text-[#555]">
+        <div class="flex-1 flex justify-around gap-8 whitespace-nowrap px-4" role="list" aria-label="Beneficios">
+            <span>Atención al cliente 24/7</span> <span class="text-[#333]">✦</span>
+            <span>Mayor facturación</span> <span class="text-[#333]">✦</span>
+            <span>Ahorra tiempo</span> <span class="text-[#333]">✦</span>
+            <span>Captación de clientes</span> <span class="text-[#333]">✦</span>
+            <span>Menor coste</span> <span class="text-[#333]">✦</span>
+            <span>Asistente 24/7</span> <span class="text-[#333]">✦</span>
+        </div>
+        <div class="flex-1 flex justify-around gap-8 whitespace-nowrap px-4" aria-hidden="true">
+            <span>Atención al cliente 24/7</span> <span class="text-[#333]">✦</span>
+            <span>Mayor facturación</span> <span class="text-[#333]">✦</span>
+            <span>Ahorra tiempo</span> <span class="text-[#333]">✦</span>
+            <span>Captación de clientes</span> <span class="text-[#333]">✦</span>
+            <span>Menor coste</span> <span class="text-[#333]">✦</span>
+            <span>Asistente 24/7</span> <span class="text-[#333]">✦</span>
+        </div>
+    </div>
+</div>
+
+<!-- Stats Grid (Brutalist) -->
+<section class="border-b border-[#222]">
+    <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#222]">
+        <div class="p-12 md:p-16 flex flex-col justify-center items-center text-center hover:bg-[#0a0a0a] transition-colors">
+            <span class="text-5xl md:text-6xl font-display font-bold mb-4">-80%</span>
+            <span class="text-[#888] font-medium text-sm md:text-base uppercase tracking-wide">de tiempo en tareas repetitivas</span>
+        </div>
+        <div class="p-12 md:p-16 flex flex-col justify-center items-center text-center hover:bg-[#0a0a0a] transition-colors">
+            <span class="text-5xl md:text-6xl font-display font-bold mb-4">24/7</span>
+            <span class="text-[#888] font-medium text-sm md:text-base uppercase tracking-wide">atiende a tus clientes sin descanso</span>
+        </div>
+        <div class="p-12 md:p-16 flex flex-col justify-center items-center text-center hover:bg-[#0a0a0a] transition-colors">
+            <svg class="h-12 md:h-[60px] w-auto mb-4" viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Gráfica en crecimiento">
+                <path d="M4 4v40h56" stroke-width="3"/>
+                <path d="M12 34l12-12 9 8 19-20" stroke-width="4"/>
+                <path d="M41 10h11v11" stroke-width="4"/>
+            </svg>
+            <span class="text-[#888] font-medium text-sm md:text-base uppercase tracking-wide">Vendes más y gastas menos</span>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="servicios" class="py-24 px-6 border-b border-[#222]">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
+            <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight">Lo que hacemos <br>por tu negocio.</h2>
+            <p class="text-[#888] max-w-sm">Dos asistentes con inteligencia artificial que atienden a tus clientes por ti: uno por chat y otro por teléfono.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Servicio 1: Chatbots -->
+            <article class="border border-[#222] hover:border-[#444] transition-colors bg-[#080808] flex flex-col min-w-0">
+                <div class="p-8 md:p-10 flex flex-col gap-5 flex-1">
+                    <span class="text-[#555] font-display text-xl font-medium">01 —</span>
+                    <h3 class="text-2xl md:text-3xl font-display font-bold">Chatbot para WhatsApp y tu web</h3>
+                    <p class="text-lg text-[#ededed] leading-snug">Contesta a cada cliente en segundos, a cualquier hora, para que no se te escape ninguna venta.</p>
+                    <p class="text-[#888] leading-relaxed">Aprende cómo funciona tu negocio y responde por ti en WhatsApp, en tu web o en Instagram. Resuelve dudas, detecta quién está interesado de verdad y da citas sin que tengas que hacer nada.</p>
+                    <ul class="service-list">
+                        <li>Responde al momento, de día y de noche</li>
+                        <li>Guarda los datos de cada cliente interesado</li>
+                        <li>Da citas y envía presupuestos</li>
+                    </ul>
+                </div>
+
+                <!-- Vídeo demo (animación) -->
+                <div class="demo" data-duration="12000">
+                    <div class="demo-screen aspect-[4/5] sm:aspect-[4/3] relative overflow-hidden border-y border-[#222]" role="img" aria-label="Demostración: un cliente pide cita por chat y el chatbot la reserva en segundos">
+                        <div class="absolute inset-0 flex flex-col">
+                            <div class="flex items-center gap-3 px-4 py-3 border-b border-[#1c1c1c] bg-[#0e0e0e]">
+                                <div class="w-9 h-9 rounded-full bg-white text-black font-display font-bold flex items-center justify-center text-sm" aria-hidden="true">A</div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-sm font-medium">Asistente IA</p>
+                                    <p class="text-xs text-[#25D366]">en línea · responde al instante</p>
+                                </div>
+                                <span class="demo-tag">Ejemplo</span>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-end gap-2 p-4 overflow-hidden">
+                                <div class="msg msg-user" data-at="600">Hola, ¿tenéis hueco para una cita el jueves por la tarde?</div>
+                                <div class="typing" data-at="1400" data-until="2800" hidden><span></span><span></span><span></span></div>
+                                <div class="msg msg-bot" data-at="2800">¡Hola! Sí, el jueves tengo libre a las 17:00 y a las 18:30. ¿Cuál te viene mejor?</div>
+                                <div class="msg msg-user" data-at="4600">A las 17:00, perfecto.</div>
+                                <div class="typing" data-at="5400" data-until="6600" hidden><span></span><span></span><span></span></div>
+                                <div class="msg msg-bot" data-at="6600">Hecho ✓ Cita reservada el jueves a las 17:00. Te envío un recordatorio el día antes.</div>
+                                <div class="sys-chip" data-at="8200">✓ Cliente guardado · Cita apuntada en tu agenda</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-controls">
+                        <button type="button" id="demo-toggle-chat" class="demo-toggle" aria-label="Pausar demostración">
+                            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+                        </button>
+                        <div class="demo-track"><div class="demo-progress"></div></div>
+                        <span class="demo-time">0:00 / 0:12</span>
+                        <button type="button" id="demo-sound-chat" class="demo-sound" aria-pressed="false" aria-label="Activar sonido">
+                            <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            <svg class="i-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            <span class="demo-sound-label">Activar sonido</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Servicio 2: Agentes telefónicos IA -->
+            <article class="border border-[#222] hover:border-[#444] transition-colors bg-[#080808] flex flex-col min-w-0">
+                <div class="p-8 md:p-10 flex flex-col gap-5 flex-1">
+                    <span class="text-[#555] font-display text-xl font-medium">02 —</span>
+                    <h3 class="text-2xl md:text-3xl font-display font-bold">Agente telefónico con IA</h3>
+                    <p class="text-lg text-[#ededed] leading-snug">Contesta todas las llamadas de tu negocio, también fuera de horario, para que ningún cliente se vaya con la competencia.</p>
+                    <p class="text-[#888] leading-relaxed">Una voz natural que coge el teléfono por ti. Entiende lo que pide el cliente, le da cita o toma su pedido y te deja apuntado un resumen de cada llamada. Si hace falta, pasa la llamada a alguien de tu equipo.</p>
+                    <ul class="service-list">
+                        <li>Sin llamadas perdidas ni esperas</li>
+                        <li>Atiende varias llamadas a la vez y en varios idiomas</li>
+                        <li>Te apunta un resumen de cada llamada</li>
+                    </ul>
+                </div>
+
+                <!-- Vídeo demo (animación) -->
+                <div class="demo" data-duration="39500" data-audio="audio/llamada-clinica.mp3">
+                    <div class="demo-screen aspect-[4/5] sm:aspect-[4/3] relative overflow-hidden border-y border-[#222]" role="img" aria-label="Demostración: el agente telefónico IA de una clínica dental atiende a un paciente que pregunta por la ortodoncia invisible y le reserva una cita">
+                        <div class="absolute inset-0 flex flex-col">
+                            <div class="flex items-center gap-3 px-4 py-3 border-b border-[#1c1c1c] bg-[#0e0e0e]">
+                                <div class="call-icon w-9 h-9 rounded-full flex items-center justify-center" aria-hidden="true">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-sm font-medium tabular-nums">+34 6•• ••• •••</p>
+                                    <p class="text-xs text-[#888]">
+                                        <span data-at="0" data-until="1200" data-ring>Llamada entrante…</span>
+                                        <span data-at="1200" hidden><span class="text-[#25D366]">Atendida por el agente IA</span> · <span class="tabular-nums" data-timer="1200">0:00</span></span>
+                                    </p>
+                                </div>
+                                <span class="demo-tag">Ejemplo</span>
+                            </div>
+                            <div class="px-4 pt-4">
+                                <div class="wave" data-active="1200-35800" aria-hidden="true"></div>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-end gap-3 p-4 overflow-hidden">
+                                <div class="line line-agent" data-at="1600"><span class="who">Agente IA</span><p>Hola, buenos días. ¿En qué puedo ayudarte?</p></div>
+                                <div class="line" data-at="4250"><span class="who">Paciente</span><p>Hola, muy buenas. Quería información sobre la ortodoncia invisible.</p></div>
+                                <div class="line line-agent" data-at="8330"><span class="who">Agente IA</span><p>Sí, mira, la primera visita de ortodoncia invisible es gratuita e incluye un escáner 3D. ¿Quieres que te reserve una cita?</p></div>
+                                <div class="line" data-at="15470"><span class="who">Paciente</span><p>Vale, sí. Si puede ser, el lunes por la mañana.</p></div>
+                                <div class="line line-agent" data-at="18260"><span class="who">Agente IA</span><p>Perfecto. Te la dejo por aquí el lunes a las 10 de la mañana. ¿Cuál es tu nombre?</p></div>
+                                <div class="line" data-at="23520"><span class="who">Paciente</span><p>Mi nombre es Manuel.</p></div>
+                                <div class="line line-agent" data-at="24780"><span class="who">Agente IA</span><p>Genial, ahora en nada te llegará la confirmación al móvil. ¿Necesitas algo más?</p></div>
+                                <div class="line" data-at="29630"><span class="who">Paciente</span><p>No, eso es todo. Muchas gracias.</p></div>
+                                <div class="line line-agent" data-at="31980"><span class="who">Agente IA</span><p>¡Gracias a ti! ¡Que tengas un buen día!</p></div>
+                                <div class="line" data-at="34310"><span class="who">Paciente</span><p>¡Igualmente! ¡Buen día!</p></div>
+                                <div class="sys-chip" data-at="36400">✓ Cita de Manuel en tu agenda · Resumen de la llamada guardado</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-controls">
+                        <button type="button" id="demo-toggle-phone" class="demo-toggle" aria-label="Pausar demostración">
+                            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+                        </button>
+                        <div class="demo-track"><div class="demo-progress"></div></div>
+                        <span class="demo-time">0:00 / 0:39</span>
+                        <button type="button" id="demo-sound-phone" class="demo-sound" aria-pressed="false" aria-label="Activar sonido">
+                            <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            <svg class="i-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            <span class="demo-sound-label">Activar sonido</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- Why Us Section -->
+<section id="beneficios" class="py-24 px-6 border-b border-[#222] bg-[#0a0a0a]">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div>
+            <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight mb-8">Por qué <br>elegirnos.</h2>
+            <p class="text-[#888] mb-8 text-lg">Te lo dejamos todo montado y funcionando. Tú solo te ocupas de atender a los nuevos clientes.</p>
+            <a href="#formulario" class="inline-flex items-center gap-2 border-b border-white pb-1 font-medium hover:text-[#888] hover:border-[#888] transition-colors" aria-label="Ir al formulario de contacto">
+                Habla con nosotros <span aria-hidden="true">→</span>
+            </a>
+        </div>
+        <div class="flex flex-col gap-8">
+            <div class="pb-8 border-b border-[#222]">
+                <h3 class="text-xl font-display font-bold mb-3 flex items-center gap-4">
+                    <span class="text-[#555] text-sm">01 —</span> Funciona con lo que ya usas
+                </h3>
+                <p class="text-[#888] pl-11">
+                    Se conecta con las herramientas de tu día a día: WhatsApp, tu agenda, tu correo o tu programa de clientes. No tienes que aprender nada nuevo.
+                </p>
+            </div>
+            <div class="pb-8 border-b border-[#222]">
+                <h3 class="text-xl font-display font-bold mb-3 flex items-center gap-4">
+                    <span class="text-[#555] text-sm">02 —</span> Pensado para que ganes más
+                </h3>
+                <p class="text-[#888] pl-11">
+                    Todo lo que hacemos busca dos cosas: que gastes menos tiempo y dinero en tareas repetitivas, y que consigas más clientes.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="py-24 md:py-32 px-6 border-b border-[#222]">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-display font-bold tracking-tight text-balance mb-16 md:mb-20 max-w-2xl">Preguntas frecuentes</h2>
+
+        <div class="faq-grid">
+            <div class="faq-row">
+                <h3 class="faq-q">¿Qué tareas puede hacer la IA por mí?</h3>
+                <div class="faq-a">
+                    <ul class="faq-list">
+                        <li>Conseguir clientes y decirte cuáles están más interesados</li>
+                        <li>Atender a tus clientes las 24 horas, todos los días de la semana</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-row">
+                <h3 class="faq-q">¿Necesito saber de tecnología?</h3>
+                <div class="faq-a">
+                    <p>No. Nosotros lo preparamos y lo conectamos todo. Te lo entregamos listo para usar.</p>
+                </div>
+            </div>
+
+            <div class="faq-row">
+                <h3 class="faq-q">¿Cuánto tardáis en tenerlo listo?</h3>
+                <div class="faq-a">
+                    <p><strong class="text-[#ededed] font-medium">Entre 1 y 3 días.</strong> En ese tiempo lo preparamos, lo conectamos con tus herramientas y lo dejamos funcionando.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Formulario de contacto -->
+<section id="formulario" class="py-24 md:py-32 px-6 border-b border-[#222] bg-[#0a0a0a]">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-12 md:gap-16">
+        <div class="min-w-0">
+            <h2 class="text-3xl md:text-5xl font-display font-bold tracking-tight text-balance mb-6">Hablemos de tu negocio.</h2>
+            <p class="text-[#888] text-lg leading-relaxed max-w-md">Cuéntanos a qué te dedicas y te respondemos por WhatsApp con una propuesta para ti.</p>
+        </div>
+
+        <form id="lead-form" class="lead-form min-w-0" novalidate>
+            <div class="field">
+                <label for="lead-nombre">Nombre</label>
+                <input id="lead-nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+                <p class="field-error" id="lead-nombre-error" hidden>Escribe tu nombre.</p>
+            </div>
+            <div class="field">
+                <label for="lead-negocio">Tipo de negocio</label>
+                <input id="lead-negocio" name="negocio" type="text" autocomplete="organization-title" required placeholder="Ej.: clínica dental, inmobiliaria, gimnasio…">
+                <p class="field-error" id="lead-negocio-error" hidden>Indica a qué se dedica tu negocio.</p>
+            </div>
+            <div class="field">
+                <label for="lead-comentario">Comentario</label>
+                <textarea id="lead-comentario" name="comentario" rows="5" placeholder="¿Cómo puedo ayudarte?"></textarea>
+            </div>
+            <button type="submit" class="lead-submit">Enviar por WhatsApp <span aria-hidden="true">→</span></button>
+            <p class="text-xs text-[#666] leading-relaxed">Al enviar se abre WhatsApp con tu mensaje listo. Consulta nuestra <a href="#privacidad" class="underline underline-offset-2 hover:text-white">política de privacidad</a>.</p>
+            <div id="lead-ok" class="lead-ok" role="status" hidden>
+                <p class="text-[#ededed] font-medium">Tu mensaje está listo en WhatsApp.</p>
+                <p class="text-[#888] text-sm">Si no se ha abierto, pulsa aquí para enviarlo:</p>
+                <a id="lead-wa" href="https://wa.me/34614576542" target="_blank" rel="noopener noreferrer" class="lead-wa">Abrir WhatsApp</a>
+            </div>
+        </form>
+    </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer id="contacto" class="py-12 px-6 bg-[#030303] text-center md:text-left">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex flex-col gap-2">
+            <a href="#" class="text-2xl font-display font-bold tracking-tight uppercase" aria-label="Volver al inicio de Aether">
+                Aether
+            </a>
+            <p class="text-[#555] text-sm">&copy; 2026 Aether. Todos los derechos reservados.</p>
+            <nav class="flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-1 text-xs text-[#666]" aria-label="Información legal">
+                <a href="#aviso-legal" class="hover:text-white transition-colors">Aviso legal</a>
+                <a href="#privacidad" class="hover:text-white transition-colors">Política de privacidad</a>
+                <a href="#cookies" class="hover:text-white transition-colors">Política de cookies</a>
+            </nav>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-medium">
+            <a href="mailto:aether.avatar@gmail.com" class="text-[#888] hover:text-white transition-colors" aria-label="Enviar correo electrónico a aether.avatar@gmail.com">
+                aether.avatar@gmail.com
+            </a>
+            <a href="https://wa.me/34614576542" target="_blank" rel="noopener noreferrer" class="bg-[#222] text-white px-4 py-2 rounded text-xs hover:bg-[#333] transition-colors uppercase tracking-wider" aria-label="Contactar rápidamente por WhatsApp">
+                WhatsApp
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- Páginas legales (se abren con #aviso-legal, #privacidad y #cookies) -->
+<div id="legal-overlay" class="legal-overlay" hidden>
+    <div class="legal-bar">
+        <span class="font-display font-bold uppercase tracking-tight">Aether</span>
+        <a href="#contacto" class="legal-close" id="legal-close">Cerrar <span aria-hidden="true">✕</span></a>
+    </div>
+
+    <article id="legal-aviso-legal" class="legal-doc" data-legal="aviso-legal" aria-labelledby="t-aviso" hidden>
+        <h1 id="t-aviso">Aviso legal</h1>
+        <p class="legal-date">Última actualización: 28 de noviembre de 2026</p>
+
+        <h2>1. Datos identificativos</h2>
+        <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>
+        <ul>
+            <li><strong>Titular:</strong> Hugo Pérez Mené</li>
+            <li><strong>NIF:</strong> 26055790X</li>
+            <li><strong>Nombre comercial:</strong> Aether</li>
+            <li><strong>Domicilio:</strong> Calle La Milagrosa 30, España</li>
+            <li><strong>Correo electrónico:</strong> aether.avatar@gmail.com</li>
+            <li><strong>Teléfono / WhatsApp:</strong> +34 614 576 542</li>
+            <li><strong>Sitio web:</strong> aetherstudio.es</li>
+        </ul>
+
+        <h2>2. Objeto</h2>
+        <p>Este aviso legal regula el acceso y el uso del sitio web aetherstudio.es (en adelante, «el sitio web»), en el que Aether presenta sus servicios de automatización con inteligencia artificial para empresas. Acceder al sitio web implica aceptar estas condiciones.</p>
+
+        <h2>3. Condiciones de uso</h2>
+        <p>El usuario se compromete a hacer un uso adecuado y lícito del sitio web y de sus contenidos, de acuerdo con la legislación vigente, la buena fe y el orden público. Queda prohibido usar el sitio web con fines ilícitos o que puedan dañar los derechos de terceros o el funcionamiento del propio sitio.</p>
+
+        <h2>4. Propiedad intelectual e industrial</h2>
+        <p>Los textos, diseños, logotipos, audios, código fuente y demás contenidos del sitio web son titularidad de Aether o se usan con autorización de sus titulares. Queda prohibida su reproducción, distribución, comunicación pública o transformación sin autorización expresa, salvo para uso personal y privado.</p>
+
+        <h2>5. Responsabilidad</h2>
+        <p>Aether trabaja para que la información del sitio web sea correcta y esté actualizada, pero no garantiza la ausencia de errores ni la disponibilidad continua del sitio. Los ejemplos y demostraciones que aparecen en la web son ilustrativos. Aether no se hace responsable de los daños derivados del uso indebido del sitio web.</p>
+
+        <h2>6. Enlaces a terceros</h2>
+        <p>El sitio web incluye enlaces a servicios de terceros, como WhatsApp. Aether no controla ni se responsabiliza de sus contenidos ni de sus políticas, que se rigen por sus propias condiciones.</p>
+
+        <h2>7. Legislación aplicable y jurisdicción</h2>
+        <p>Este aviso legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la ley; cuando el usuario sea consumidor, a los de su domicilio.</p>
+    </article>
+
+    <article id="legal-privacidad" class="legal-doc" data-legal="privacidad" aria-labelledby="t-privacidad" hidden>
+        <h1 id="t-privacidad">Política de privacidad</h1>
+        <p class="legal-date">Última actualización: 28 de noviembre de 2026</p>
+
+        <h2>1. Responsable del tratamiento</h2>
+        <ul>
+            <li><strong>Responsable:</strong> Hugo Pérez Mené (Aether)</li>
+            <li><strong>NIF:</strong> 26055790X</li>
+            <li><strong>Domicilio:</strong> Calle La Milagrosa 30, España</li>
+            <li><strong>Correo electrónico:</strong> aether.avatar@gmail.com</li>
+        </ul>
+        <p>Esta política cumple el Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+
+        <h2>2. Qué datos tratamos</h2>
+        <p>Solo tratamos los datos que nos facilitas cuando contactas con nosotros por correo electrónico, por WhatsApp o mediante el formulario de contacto: nombre, tipo de negocio, teléfono, correo electrónico y el contenido de tu consulta.</p>
+        <p>El formulario no guarda tus datos en esta web: al enviarlo se abre WhatsApp con tu mensaje para que lo envíes tú, y lo recibimos a través de ese canal. Este sitio web no recoge datos de navegación con fines de analítica o publicidad.</p>
+
+        <h2>3. Para qué los usamos</h2>
+        <ul>
+            <li>Responder a tus consultas y enviarte presupuestos.</li>
+            <li>Gestionar la relación comercial y prestar los servicios que contrates.</li>
+            <li>Enviarte información sobre nuestros servicios, solo si nos das tu consentimiento.</li>
+        </ul>
+
+        <h2>4. Base legal</h2>
+        <ul>
+            <li>Tu consentimiento al contactar con nosotros o enviarnos el formulario (art. 6.1.a RGPD).</li>
+            <li>La aplicación de medidas precontractuales y la ejecución del contrato (art. 6.1.b RGPD).</li>
+            <li>El cumplimiento de obligaciones legales, como las fiscales y contables (art. 6.1.c RGPD).</li>
+        </ul>
+
+        <h2>5. Cuánto tiempo los conservamos</h2>
+        <p>Si no llegas a contratar, conservamos tus datos un máximo de 12 meses desde el último contacto. Si contratas, durante la relación comercial y, después, durante los plazos que exige la ley.</p>
+
+        <h2>6. Destinatarios</h2>
+        <p>No cedemos tus datos a terceros salvo obligación legal. Para comunicarnos contigo usamos proveedores como Google (correo electrónico) y WhatsApp (Meta), que pueden tratar datos fuera del Espacio Económico Europeo. Estas transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
+
+        <h2>7. Tus derechos</h2>
+        <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento. Escríbenos a aether.avatar@gmail.com indicando el derecho que quieres ejercer.</p>
+        <p>Si consideras que no hemos tratado tus datos correctamente, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a>).</p>
+
+        <h2>8. Seguridad</h2>
+        <p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdida, acceso no autorizado o uso indebido.</p>
+
+        <h2>9. Menores de edad</h2>
+        <p>Nuestros servicios se dirigen a empresas y profesionales. No tratamos de forma consciente datos de menores de 14 años.</p>
+
+        <h2>10. Cambios en esta política</h2>
+        <p>Podemos actualizar esta política para adaptarla a cambios legales o de servicio. La fecha de la última actualización aparece al principio.</p>
+    </article>
+
+    <article id="legal-cookies" class="legal-doc" data-legal="cookies" aria-labelledby="t-cookies" hidden>
+        <h1 id="t-cookies">Política de cookies</h1>
+        <p class="legal-date">Última actualización: 28 de noviembre de 2026</p>
+
+        <h2>1. Qué son las cookies</h2>
+        <p>Las cookies son pequeños archivos que un sitio web guarda en tu navegador para recordar información sobre tu visita.</p>
+
+        <h2>2. Cookies que usa este sitio web</h2>
+        <p>Este sitio web no utiliza cookies propias ni de terceros con fines analíticos, publicitarios o de seguimiento. Por eso no te pedimos consentimiento con un banner de cookies.</p>
+
+        <h2>3. Recursos de terceros</h2>
+        <p>Para mostrar correctamente la web cargamos tipografías de Google Fonts y una librería de estilos (Tailwind CSS) desde servidores externos. Al cargarlas, tu navegador se conecta a esos servidores, que reciben tu dirección IP para poder enviarte los archivos. Estos recursos no instalan cookies.</p>
+
+        <h2>4. Cambios</h2>
+        <p>Si en el futuro incorporamos cookies de analítica o publicidad, actualizaremos esta política y te pediremos tu consentimiento antes de instalarlas.</p>
+
+        <h2>5. Cómo gestionar las cookies</h2>
+        <p>Puedes ver, bloquear o eliminar las cookies desde la configuración de tu navegador (Chrome, Safari, Firefox, Edge u otros).</p>
+
+        <h2>6. Contacto</h2>
+        <p>Si tienes cualquier duda, escríbenos a aether.avatar@gmail.com.</p>
+    </article>
+</div>
+
+<!-- Botón flotante de WhatsApp (Verde sólido) -->
+<a href="https://wa.me/34614576542" target="_blank" rel="noopener noreferrer"
+   class="wa-float fixed z-50 bg-[#25D366] text-white p-4 rounded-full shadow-[0_4px_20px_rgba(37,211,102,0.3)] hover:scale-110 hover:shadow-[0_4px_25px_rgba(37,211,102,0.5)] transition-all duration-300 flex items-center justify-center"
+   aria-label="Chatear con nosotros en WhatsApp">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.88-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.015c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+</a>
+
+<!-- JavaScript de las demos animadas (con sonido opcional) -->
+<script>
+    (function () {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // --- Efectos (Web Audio) ---
+        var audioCtx = null;
+        function ctx() {
+            if (!audioCtx) {
+                var AC = window.AudioContext || window.webkitAudioContext;
+                if (AC) audioCtx = new AC();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+            return audioCtx;
+        }
+        function tone(freq, start, len, vol) {
+            var c = ctx(); if (!c) return;
+            var o = c.createOscillator(), g = c.createGain();
+            var t0 = c.currentTime + start;
+            o.type = 'sine'; o.frequency.value = freq;
+            g.gain.setValueAtTime(0.0001, t0);
+            g.gain.exponentialRampToValueAtTime(vol, t0 + 0.01);
+            g.gain.exponentialRampToValueAtTime(0.0001, t0 + len);
+            o.connect(g); g.connect(c.destination);
+            o.start(t0); o.stop(t0 + len + 0.05);
+        }
+        function pop(outgoing) { if (outgoing) tone(660, 0, 0.12, 0.12); else { tone(880, 0, 0.12, 0.14); tone(1320, 0.05, 0.1, 0.05); } }
+        function chime() { tone(990, 0, 0.18, 0.1); tone(1320, 0.1, 0.25, 0.08); }
+        function ring() { tone(425, 0, 0.4, 0.1); tone(425, 0.55, 0.4, 0.1); }
+
+        function fmt(ms) {
+            var s = Math.max(0, Math.floor(ms / 1000));
+            return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+        }
+
+        var currentSound = null;
+
+        document.querySelectorAll('.demo').forEach(function (demo) {
+            var dur = +demo.dataset.duration;
+            var steps = Array.prototype.slice.call(demo.querySelectorAll('[data-at]'));
+            var btn = demo.querySelector('.demo-toggle');
+            var soundBtn = demo.querySelector('.demo-sound');
+            var bar = demo.querySelector('.demo-progress');
+            var time = demo.querySelector('.demo-time');
+            var timer = demo.querySelector('[data-timer]');
+            var wave = demo.querySelector('.wave');
+            var waveFrom = 0, waveTo = 0;
+
+            // Pista de voz grabada (agente telefónico)
+            var track = null;
+            if (demo.dataset.audio) {
+                track = new Audio(demo.dataset.audio);
+                track.preload = 'auto';
+            }
+
+            if (wave) {
+                var html = '';
+                for (var i = 0; i < 28; i++) {
+                    var h = (0.3 + Math.abs(Math.sin(i * 1.7)) * 0.7).toFixed(2);
+                    html += '<i style="--h:' + h + ';--d:' + (-(i * 0.07)).toFixed(2) + 's"></i>';
+                }
+                wave.innerHTML = html;
+                var r = wave.dataset.active.split('-');
+                waveFrom = +r[0]; waveTo = +r[1];
+            }
+
+            var t = reduce ? dur - 1 : 0;
+            var playing = !reduce;
+            var looping = false, last = null;
+            var sound = false;
+            var api = {};
+
+            function trackActive() { return sound && track && !track.paused && !track.ended; }
+
+            function playTrack() {
+                if (!track) return;
+                var p;
+                try {
+                    if (t / 1000 < (track.duration || Infinity)) {
+                        track.currentTime = t / 1000;
+                        p = track.play();
+                    }
+                } catch (e) {}
+                if (p && p.catch) p.catch(function () {});
+            }
+            function pauseTrack() { if (track) track.pause(); }
+
+            function onShow(el) {
+                if (!sound) return;
+                if (el.classList.contains('msg')) pop(el.classList.contains('msg-user'));
+                else if (el.classList.contains('sys-chip')) chime();
+                else if (el.hasAttribute('data-ring')) ring();
+            }
+
+            function render() {
+                steps.forEach(function (el) {
+                    var at = +el.dataset.at;
+                    var until = el.dataset.until ? +el.dataset.until : Infinity;
+                    var vis = t >= at && t < until;
+                    if (vis && el.hidden) { el.hidden = false; onShow(el); }
+                    else if (!vis) el.hidden = true;
+                });
+                bar.style.width = Math.min(100, t / dur * 100) + '%';
+                time.textContent = fmt(t) + ' / ' + fmt(dur);
+                if (timer) timer.textContent = fmt(t - +timer.dataset.timer);
+                if (wave) wave.classList.toggle('active', t >= waveFrom && t < waveTo);
+                demo.classList.toggle('is-playing', playing);
+                demo.classList.toggle('sound-on', sound);
+                btn.setAttribute('aria-label', playing ? 'Pausar demostración' : 'Reproducir demostración');
+                soundBtn.setAttribute('aria-pressed', sound ? 'true' : 'false');
+                soundBtn.setAttribute('aria-label', sound ? 'Silenciar' : 'Activar sonido');
+            }
+
+            function frame(now) {
+                if (!playing) { looping = false; last = null; return; }
+                if (last !== null) {
+                    // Con la voz sonando, el reloj de la demo sigue al audio
+                    var t2 = trackActive() ? track.currentTime * 1000 : t + (now - last);
+                    if (t2 >= dur) {
+                        if (sound) { t2 = dur - 1; playing = false; pauseTrack(); }
+                        else { t2 = 0; }
+                    }
+                    t = t2;
+                }
+                last = now;
+                render();
+                requestAnimationFrame(frame);
+            }
+
+            function start() {
+                if (!looping) { looping = true; last = null; requestAnimationFrame(frame); }
+            }
+
+            function restart() {
+                steps.forEach(function (el) { el.hidden = true; });
+                t = 0; playing = true;
+                if (sound) playTrack();
+                render(); start();
+            }
+
+            api.mute = function () { sound = false; pauseTrack(); render(); };
+
+            btn.addEventListener('click', function () {
+                if (!playing && t >= dur - 1) { restart(); return; }
+                playing = !playing;
+                if (playing && sound) playTrack();
+                if (!playing) pauseTrack();
+                render();
+                if (playing) start();
+            });
+
+            soundBtn.addEventListener('click', function () {
+                sound = !sound;
+                if (sound) {
+                    if (currentSound && currentSound !== api) currentSound.mute();
+                    currentSound = api;
+                    ctx();
+                    restart();
+                } else {
+                    if (currentSound === api) currentSound = null;
+                    pauseTrack();
+                    render();
+                }
+            });
+
+            render();
+            if (playing) start();
+        });
+    })();
+</script>
+
+<!-- JavaScript del formulario de contacto -->
+<script>
+    (function () {
+        var form = document.getElementById('lead-form');
+        var ok = document.getElementById('lead-ok');
+        var link = document.getElementById('lead-wa');
+        var required = [
+            [document.getElementById('lead-nombre'), document.getElementById('lead-nombre-error')],
+            [document.getElementById('lead-negocio'), document.getElementById('lead-negocio-error')]
+        ];
+
+        function check(pair) {
+            var bad = !pair[0].value.trim();
+            pair[0].setAttribute('aria-invalid', bad ? 'true' : 'false');
+            pair[0].setAttribute('aria-describedby', bad ? pair[1].id : '');
+            pair[1].hidden = !bad;
+            return !bad;
+        }
+        required.forEach(function (pair) {
+            pair[0].addEventListener('input', function () { if (!pair[1].hidden) check(pair); });
+        });
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var valid = true, first = null;
+            required.forEach(function (pair) { if (!check(pair)) { valid = false; first = first || pair[0]; } });
+            if (!valid) { first.focus(); return; }
+
+            var nombre = form.nombre.value.trim();
+            var negocio = form.negocio.value.trim();
+            var comentario = form.comentario.value.trim();
+            var msg = 'Hola, soy ' + nombre + '.\nTipo de negocio: ' + negocio + (comentario ? '\nComentario: ' + comentario : '');
+            var url = 'https://wa.me/34614576542?text=' + encodeURIComponent(msg);
+
+            link.href = url;
+            ok.hidden = false;
+            try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+        });
+    })();
+</script>
+
+<!-- JavaScript de las páginas legales -->
+<script>
+    (function () {
+        var overlay = document.getElementById('legal-overlay');
+        var docs = overlay.querySelectorAll('[data-legal]');
+        function route() {
+            var id = location.hash.replace('#', '');
+            var found = false;
+            docs.forEach(function (d) {
+                var on = d.dataset.legal === id;
+                d.hidden = !on;
+                if (on) found = true;
+            });
+            overlay.hidden = !found;
+            document.documentElement.classList.toggle('legal-open', found);
+            if (found) { overlay.scrollTop = 0; document.getElementById('legal-close').focus({ preventScroll: true }); }
+        }
+        window.addEventListener('hashchange', route);
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !overlay.hidden) location.hash = 'contacto';
+        });
+        route();
+    })();
+</script>
+</body>
+</html>
